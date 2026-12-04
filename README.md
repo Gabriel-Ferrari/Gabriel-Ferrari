@@ -35,11 +35,24 @@ Finanças pessoais com infraestrutura 100% gratuita. Lança gastos sozinho a par
 
 ### [ycar-site](https://github.com/Gabriel-Ferrari/ycar-site)
 
-Site da YCar Executive, transporte executivo em São Paulo. Pré-renderizado, reserva direto no WhatsApp e painel para o dono editar textos e fotos. Lighthouse mobile: 97 de performance, 100 no resto.
+Freelance para a YCar Executive, transporte executivo em São Paulo. Pré-renderizado, em 3 idiomas, com reserva direto no WhatsApp e painel para o cliente editar textos e fotos. PageSpeed: 100 em desempenho (mediana de 5 execuções no celular), acessibilidade, práticas recomendadas e SEO.
 
 `Angular 22` `SSG` `Signals` `Cloudflare Workers`
 
 [Site](https://ycarexecutive.com.br) · [Código](https://github.com/Gabriel-Ferrari/ycar-site)
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### [mini-transferencias-aws](https://github.com/Gabriel-Ferrari/mini-transferencias-aws)
+
+Estudo de AWS serverless: fluxo de transferência bancária com fila, consumidor idempotente e eventos, implantado numa conta própria. API Gateway e Lambda em Python, SQS com DLQ, DynamoDB single-table, EventBridge e a mesma API em FastAPI no ECS Fargate, tudo em AWS CDK, com testes em pytest.
+
+`AWS CDK` `Lambda` `SQS` `DynamoDB` `EventBridge` `ECS Fargate` `Python`
+
+[Código](https://github.com/Gabriel-Ferrari/mini-transferencias-aws)
 
 </td>
 </tr>

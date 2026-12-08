@@ -2,19 +2,34 @@
 
 # Gabriel Ferrari Silva
 
-**Especialista Angular · Lead Front-end Engineer · Full Stack Python/FastAPI**<br>
+**Engenheiro de Software Full Stack** · Angular · TypeScript · Python/FastAPI · AWS/GCP · Agentes de IA (LangGraph, LLMs)<br>
 São Paulo · 7 anos construindo o CRM/ERP imobiliário da [Imobzi](https://imobzi.com)
 
 <a href="https://www.linkedin.com/in/gabriel-ferrari-silva"><img src="https://skillicons.dev/icons?i=linkedin" height="32" alt="LinkedIn"></a>&nbsp;
 <a href="mailto:ferrari.gabriel2002@gmail.com"><img src="https://skillicons.dev/icons?i=gmail" height="32" alt="E-mail"></a>
 
-<img src="https://skillicons.dev/icons?i=angular,ts,rxjs,tailwind,sass,react,python,fastapi,elasticsearch,firebase,gcp,cloudflare,supabase,postgres,kotlin,vitest,jest,githubactions&perline=9" alt="Angular, TypeScript, RxJS, Tailwind, Sass, React, Python, FastAPI, Elasticsearch, Firebase, Google Cloud, Cloudflare, Supabase, Postgres, Kotlin, Vitest, Jest, GitHub Actions">
+<img src="https://skillicons.dev/icons?i=angular,ts,rxjs,tailwind,sass,react,python,fastapi,postgres,redis,elasticsearch,firebase,gcp,aws,docker,cloudflare,supabase,kotlin,vitest,jest,githubactions&perline=11" alt="Angular, TypeScript, RxJS, Tailwind, Sass, React, Python, FastAPI, Postgres, Redis, Elasticsearch, Firebase, Google Cloud, AWS, Docker, Cloudflare, Supabase, Kotlin, Vitest, Jest, GitHub Actions">
 
 </div>
 
 ## Projetos
 
 <table>
+<tr>
+<td colspan="2" valign="top">
+
+<a href="https://d1tw96bgkufe71.cloudfront.net"><img src="https://raw.githubusercontent.com/Gabriel-Ferrari/copiloto-atendimento/main/docs/tela-atendimento.jpg" alt="Tela do copiloto de atendimento: a conversa com o rascunho da resposta e, ao lado, os passos que levaram a ela"></a>
+
+### [copiloto-atendimento](https://github.com/Gabriel-Ferrari/copiloto-atendimento)
+
+Copiloto de atendimento bancário com agentes em LangGraph. A triagem separa os assuntos da mensagem, especialistas de cartões, Pix e conta respondem em paralelo (consultando dados e normas com RAG em pgvector) e uma etapa final junta tudo numa resposta só. Ação sensível, como bloquear cartão ou pedir a devolução de um Pix, e a resposta final esperam a aprovação do atendente. Na AWS, com o modelo no Bedrock, especialistas em filas SQS atendidas por workers no ECS Fargate e infraestrutura em CDK; eval da triagem e LLM-as-judge.
+
+`LangGraph` `Python` `FastAPI` `Angular 22` `Postgres/pgvector` `Amazon Bedrock` `SNS/SQS` `AWS CDK`
+
+[Demo](https://d1tw96bgkufe71.cloudfront.net) · [Código](https://github.com/Gabriel-Ferrari/copiloto-atendimento)
+
+</td>
+</tr>
 <tr>
 <td width="50%" valign="top">
 
